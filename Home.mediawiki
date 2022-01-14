@@ -1,0 +1,6 @@
+This is the home page for Luka Trkla's BCB420 journal. Welcome!
+=About Me=
+*4th year Bioinformatics & Computational Biology student
+* '''email:''' lukatrkla@mail.utoronto.ca
+=Journal Entries=
+insert here!
