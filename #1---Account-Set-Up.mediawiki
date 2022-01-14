@@ -1,0 +1,24 @@
+__TOC__
+
+{| class="wikitable"
+| Start Date || End Date || Time Estimate || Time Taken
+|-
+| 2022 JAN 13 || 2022 JAN 14 || 1 Hour 30 Min. || 2 Hours 30 Min.
+|}
+
+===Objective===
+:; To establish our course repository and journal, and to download and gain familiarity with Docker by creating an image and container from the bcb420 Dockerfile.
+
+===Procedure===
+:;Submitted an issue in the 
+::Minor Point
+
+===Conclusions===
+
+* Point 1
+
+===Outlook===
+
+* Point 1
+
+'''This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
