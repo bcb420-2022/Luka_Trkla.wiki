@@ -4,3 +4,5 @@ This is the home page for Luka Trkla's BCB420 journal. Welcome!
 * '''email:''' lukatrkla@mail.utoronto.ca
 =Journal Entries=
 [[#1 - Account Set Up|#1 - Account Set Up]]
+
+ This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
