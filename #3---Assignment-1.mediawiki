@@ -1,0 +1,22 @@
+__TOC__
+
+{| class="wikitable"
+| Start Date || End Date || Time Estimate || Time Taken
+|-
+| 2022 Feb 09|| ?? || 7 Hours || ??
+|}
+
+===Objective===
+:; To select a data set to work on for the course, to normalize the data, perform a rudimentary analysis on it, and to submit the assignment in the proper RNotebook format.
+
+===Progress===
+:;First off, it has been too long since I have used R Notebooks for anything. To be clear, I used them and see the use in them, I am just a bit shaky on what they are. To start, I will watch [[this video | https://www.youtube.com/watch?v=TJmNvfhLCoI&ab_channel=KristineYu]] for the basic syntax.
+::Minor Point
+
+===Conclusions===
+
+* Point 1
+
+===Outlook===
+
+* Point 1
