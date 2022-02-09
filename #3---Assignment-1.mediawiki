@@ -12,7 +12,8 @@ __TOC__
 ===Progress===
 ::First off, it has been too long since I have used R Notebooks for anything. To be clear, I've used them and see the use in them... I am just a bit shaky on what they are. To start, I will watch [[this video | https://www.youtube.com/watch?v=TJmNvfhLCoI&ab_channel=KristineYu]] for the basic syntax.
 ::I remember that RStudio allows for easily producing R Notebooks, so I install all the R Markdown dependencies it requires when I press the create a R Markdown Notebook button. Some useful tips:
-::* 
+ Ctrl + Shift + Enter executes a chunk of R code in a Notebook.
+ Ctrl + Alt + I creates a new R chunk so you don't manually have to type out ```{r} ... ```
 ::Minor Point
 
 ===Conclusions===
