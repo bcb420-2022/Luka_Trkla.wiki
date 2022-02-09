@@ -7,10 +7,12 @@ __TOC__
 |}
 
 ===Objective===
-:; To select a data set to work on for the course, to normalize the data, perform a rudimentary analysis on it, and to submit the assignment in the proper RNotebook format.
+:; To select a data set to work on for the course, to normalize the data, perform a rudimentary analysis on it, and to submit the assignment in the proper R Notebook format.
 
 ===Progress===
-:;First off, it has been too long since I have used R Notebooks for anything. To be clear, I used them and see the use in them, I am just a bit shaky on what they are. To start, I will watch [[this video | https://www.youtube.com/watch?v=TJmNvfhLCoI&ab_channel=KristineYu]] for the basic syntax.
+::First off, it has been too long since I have used R Notebooks for anything. To be clear, I've used them and see the use in them... I am just a bit shaky on what they are. To start, I will watch [[this video | https://www.youtube.com/watch?v=TJmNvfhLCoI&ab_channel=KristineYu]] for the basic syntax.
+::I remember that RStudio allows for easily producing R Notebooks, so I install all the R Markdown dependencies it requires when I press the create a R Markdown Notebook button. Some useful tips:
+::* 
 ::Minor Point
 
 ===Conclusions===
