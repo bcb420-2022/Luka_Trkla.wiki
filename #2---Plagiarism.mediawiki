@@ -10,13 +10,13 @@ __TOC__
 :; To understand the importance of avoiding plagiarism, and to develop best practices to avoid producing it in the future
 
 ===Progress===
-:; Worked through the [[course prep page | https://bcb420-2022.github.io/General_course_prep/plagiarism.html]] on plagiarism.
-:; Completed the task associated with the prep page.
-:; To cite a procedure in the methods section of the journal article, you would need to include a properly formatted citation at the bottom of your text in your references section, and use a number associated with the publication where you are referencing it in your text. In the references, this would appear in IEEE format usually, but other formats are acceptable. Make sure the pages in your reference are associated with the procedure section of the article.
-:: Kishi KE, Kim YS, Fukuda M, Inoue M, Kusakizako T, Wang PY, Ramakrishnan C, Byrne EFX, Thadhani E, Paggi JM, Matsui TE, Yamashita K, Nagata T, Konno M, Quirin S, Lo M, Benster T, Uemura T, Liu K, Shibata M, Nomura N, Iwata S, Nureki O, Dror RO, Inoue K, Deisseroth K, Kato HE. Structural basis for channel conduction in the pump-like channelrhodopsin ChRmine. Cell. 2022 Jan 28:S0092-8674(22)00031-9. doi: 10.1016/j.cell.2022.01.007. Epub ahead of print. PMID: 35114111.
-:; To cite a stack overflow article, you would provide the reader with a link to the solution, and list the author's name and date of publication. For example:
+:: Worked through the [[course prep page | https://bcb420-2022.github.io/General_course_prep/plagiarism.html]] on plagiarism.
+:: Completed the task associated with the prep page.
+::: To cite a procedure in the methods section of the journal article, you would need to include a properly formatted citation at the bottom of your text in your references section, and use a number associated with the publication where you are referencing it in your text. In the references, this would appear in IEEE format usually, but other formats are acceptable. Make sure the pages in your reference are associated with the procedure section of the article.
+::: Kishi KE, Kim YS, Fukuda M, Inoue M, Kusakizako T, Wang PY, Ramakrishnan C, Byrne EFX, Thadhani E, Paggi JM, Matsui TE, Yamashita K, Nagata T, Konno M, Quirin S, Lo M, Benster T, Uemura T, Liu K, Shibata M, Nomura N, Iwata S, Nureki O, Dror RO, Inoue K, Deisseroth K, Kato HE. Structural basis for channel conduction in the pump-like channelrhodopsin ChRmine. Cell. 2022 Jan 28:S0092-8674(22)00031-9. doi: 10.1016/j.cell.2022.01.007. Epub ahead of print. PMID: 35114111.
+::: To cite a stack overflow article, you would provide the reader with a link to the solution, and list the author's name and date of publication. For example:
 :: I used this [[response provided on Sep 15 2009 at 14:46 by Ofek Shilon. | https://stackoverflow.com/questions/1427272/for-loop-construction-and-code-complexity]]
-:; To cite a classmates' journal, you would need to provide the date you read the journal as well as the link to the journal page. So here's a journal page I used from myself, which came from:
+:::To cite a classmates' journal, you would need to provide the date you read the journal as well as the link to the journal page. So here's a journal page I used from myself, which came from:
 :: [[Luka Trkla, accessed on 2022 FEB 09 at 17:20 | https://github.com/bcb420-2022/Luka_Trkla/wiki/%231---Account-Set-Up]] Usually you would want to link to a specific section that you are citing, unless you are using the whole journal as a citation.
 ===Conclusions===
 
