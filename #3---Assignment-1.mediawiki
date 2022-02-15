@@ -1,9 +1,11 @@
 __TOC__
 
+Here is a link to [[R Notebook | https://github.com/bcb420-2022/Luka_Trkla/blob/main/LukaTrklaAssignment1.Rmd]] that accompanies this journal entry
+
 {| class="wikitable"
 | Start Date || End Date || Time Estimate || Time Taken
 |-
-| 2022 Feb 09|| ?? || 7 Hours || ??
+| 2022 Feb 09|| 2022 Feb 15 || 7 Hours || 10 Hours
 |}
 
 ===Objective===
@@ -54,11 +56,20 @@ __TOC__
               x <- x[grep(x,pattern="txt",ignore.case = TRUE)];
               tail(unlist(strsplit(x,"/")),n=1)}))
 
-Of note, I selected adenocarcinoma as a concept of interest. It is a type of cancer that forms in the glands that line surrounded organs. I am particularly interested in Lung Adenocarcinoma. It is a common source of cancer to the brain from metastasized sources, which is particularly devastating and difficult to treat on patients. I was thrilled to see a set of data set of interest to me, among the 19 available sets my query gave me ([[GSE159559 | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159559]]). 
+::Of note, I selected adenocarcinoma as a concept of interest. It is a type of cancer that forms in the glands that line surrounded organs. I am particularly interested in Lung Adenocarcinoma. It is a common source of cancer to the brain from metastasized sources, which is particularly devastating and difficult to treat on patients. I was thrilled to see a set of data set of interest to me, among the 19 available sets my query gave me ([[GSE159559 | https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159559]]). 
+
+
+:: I claimed the data set successfully on [[the student wiki | https://github.com/bcb420-2022/Student_Wiki/wiki]]
+
+::I followed the remainder of the assignment components in the R Notebook, which is linked above for convenience at the top of the journal entry. To do this step I just followed the remaining unfinished instructions on the quercus page for the assignment. This involves submitting the R Notebook in the appropriate locations in the appropriate format.
+
 ===Conclusions===
 
-* Normalization is an essential component to data analyzing.
+* Normalization is an essential component to data analyzing for expression data.
+* Making sure that the expression data is obtained in a credible manner using the highest quality technologies is important for the quality of downstream data analysis
+* Configuring your data to be in a standardized format using standardized gene symbols makes manipulating and understanding the data much easier and clearer.
+* Removing outliers is contentious, but can be useful tool if done in an appropriate manner.
 
 ===Outlook===
 
-* Point 1
+* Going forward, I want to begin working on Homework 1 as soon as possible.
