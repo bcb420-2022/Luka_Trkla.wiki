@@ -17,7 +17,42 @@ __TOC__
  Ctrl + Alt + I creates a new R chunk so you don't manually have to type out ```{r} ... ```
 
  '# Title', '## Subtitle, [TEXT](https://...) this is used for a link.
-::Minor Point
+
+
+::Secondly, I wanted to select a data set that would be of interest to me. As the assignment doesn't seem to indicate that we need to submit the code we used to find the expression data set of interest to us, I thought it would be useful for me to put some fragments of the code I used to find the data set, which were modified from the lecture, given directly below:
+ con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
+ geo_tables <- dbListTables(con)
+ geo_tables
+
+ sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+             " gse.submission_date,",
+             " gse.supplementary_file",
+             "FROM",
+             " gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             " JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             " gse.submission_date > '2017-01-01' AND",
+             " gse.title LIKE '%Adenocarcinoma%' AND", 
+             " gpl.organism LIKE '%Homo sapiens%' AND",
+             " gpl.technology LIKE '%high-throughput sequencing%' ",
+             " ORDER BY gse.submission_date DESC",sep=" ")
+
+
+ rs <- dbGetQuery(con,sql)
+ # break the file names up and just get the actual file name
+ unlist(lapply(rs$supplementary_file,
+              FUN = function(x){x <- unlist(strsplit(x,";")) ;
+              x <- x[grep(x,pattern="txt",ignore.case = TRUE)];
+              tail(unlist(strsplit(x,"/")),n=1)})) [1:10]
+
+ rs <- dbGetQuery(con,sql)
+ counts_files <- rs$supplementary_file[grep(rs$supplementary_file,
+                                           pattern = "count",ignore.case = TRUE)]
+
+ qry <- unlist(lapply(counts_files,
+              FUN = function(x){x <- unlist(strsplit(x,";")) ;
+              x <- x[grep(x,pattern="txt",ignore.case = TRUE)];
+              tail(unlist(strsplit(x,"/")),n=1)}))
 
 ===Conclusions===
 
