@@ -54,6 +54,7 @@ __TOC__
               x <- x[grep(x,pattern="txt",ignore.case = TRUE)];
               tail(unlist(strsplit(x,"/")),n=1)}))
 
+Of note, I selected adenocarcinoma as a concept of interest. It is a type of cancer that forms in the glands that line surrounded organs. I am particularly interested in Lung Adenocarcinoma. It is a common source of cancer to the brain from metastasized sources, which is particularly devastating and difficult to treat on patients. I was thrilled to see a set of data among the 19 available sets my query gave me, [GSE159559 https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE159559]
 ===Conclusions===
 
 * Point 1
