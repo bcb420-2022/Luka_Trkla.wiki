@@ -26,7 +26,7 @@ __TOC__
 * How is the data formatted and released? Does it exist in some sort of standard file format?
 ** You can download the data in the standard file format as a tab-delimited file. THE .tsv files associated with the data have rows pertaining to each gene pair and columns where each pertains to some attribute of the genes or their interaction.
 * What identifiers are associated with these annotations?
-The identifier varies, but SIGNOR mainly uses UNIPROT identifiers and for the interactions uses its own SIGNOR data type.
+** The identifier varies, but SIGNOR mainly uses UNIPROT identifiers and for the interactions uses its own SIGNOR data type.
 
 ===Outlook===
 
