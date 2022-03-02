@@ -1,0 +1,35 @@
+__TOC__
+
+{| class="wikitable"
+| Start Date || End Date || Time Estimate || Time Taken
+|-
+| 2022 Feb 28|| 2022 Mar 01 || 1 Hour 30 Min. || 2 Hours
+|}
+
+===Objective===
+:; To find an annotation source and understand what type of data you have, its quality and utility
+===Progress===
+:: Started by selecting an annotation data set. I chose [https://signor.uniroma2.it/ SIGNOR 2.0].
+:: Addressed the survey and uploaded a link to the journal entry on the class wiki page.
+:: Addressed the given questions for the assignment below in Conclusions.
+
+===Conclusions===
+
+*  What sort of data is it? What sort of information does it offer us?
+** SIGNOR is repository that stores signaling information for human genes (& other species & biological entities) that gives us insight into which genes have causal interactions with other genes. SIGNOR captures these relations by associating each with a mechanism of interaction (for example, phosphorylation) and the effect on the affected genes' regulation levels. Notably SIGNOR's newer updated versions (current live version is SIGNOR 2.0) offer a graphical output with compelling contextual information when possible.
+* When and where was it published? Was it published?
+** SIGNOR was published originally in  [https://pubmed.ncbi.nlm.nih.gov/26467481/ 2015.] Its webpage is [https://signor.uniroma2.it/ here.]
+* Is this annotation set updated regularly or is it a static source?
+** This annotation set is regularly updated with continual major overhauls in between minor edits; notably it was [https://academic.oup.com/nar/article/48/D1/D504/5608992?login=false overhauled] in 2019 into a newer version, called SIGNOR 2.0. Since then, the Beta version for SIGNOR 3.0 is live (as of writing this).
+* Where can I find this data?
+** You can use the [https://signor.uniroma2.it/ webpage] without downloading it, but if you want the data downloaded, use SIGNOR's [https://signor.uniroma2.it/downloads.php download page.]
+* How is the data formatted and released? Does it exist in some sort of standard file format?
+** You can download the data in the standard file format as a tab-delimited file. THE .tsv files associated with the data have rows pertaining to each gene pair and columns where each pertains to some attribute of the genes or their interaction.
+* What identifiers are associated with these annotations?
+The identifier varies, but SIGNOR mainly uses UNIPROT identifiers and for the interactions uses its own SIGNOR data type.
+
+===Outlook===
+
+* Going forward, I will tinker around with SIGNOR to see what I can do with it.
+
+'''This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
