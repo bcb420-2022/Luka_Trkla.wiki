@@ -11,4 +11,8 @@ This is the home page for Luka Trkla's BCB420 journal. Welcome!
 
 [[#4 - Homework 1|#4 - Homework 1]]
 
+[[#5 - Homework 2|#5 - Homework 2]]
+
+[[#6 - Assignment 2|#6 - Assignment 2]]
+
 '''This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
