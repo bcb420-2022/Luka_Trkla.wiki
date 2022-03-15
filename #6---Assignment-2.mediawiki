@@ -3,14 +3,14 @@ __TOC__
 {| class="wikitable"
 | Start Date || End Date || Time Estimate || Time Taken
 |-
-| 2022 Mar 14 || ?? || 7 Hours || 44
+| 2022 Mar 14 || 2022 Mar 2022 || 7 Hours || 6 Hours 40 Min.
 |}
 
 ===Objective===
-:; In 1 sentence
+:; To perform a differential gene expression analysis (& preliminary over-representation analysis) on the data set we filtered for outliers and normalized in A1.
 
 ===Progress===
-:;Worked through Week 6 & Week 8 material to be prepared for the assignment.
+::Worked through Week 6 & Week 8 material to be prepared for the assignment.
 ::Minor Point
 
 ===Conclusions===
