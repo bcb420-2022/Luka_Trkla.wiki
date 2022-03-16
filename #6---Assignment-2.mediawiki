@@ -11,14 +11,17 @@ __TOC__
 
 ===Progress===
 ::Worked through Week 6 & Week 8 material to be prepared for the assignment.
-::Minor Point
-
+::Worked through the assignment and submitted it (hopefully) in the proper formatting.
+::Remainder of Procedure is outlined in the assignment submission. Herein, 
 ===Conclusions===
 
-* Point 1
-
+* Learned that EdgeR offers an analysis package for RNASeq data that offers different models you can use for differential
+expression.
+* Annotation data is bountiful, but it is of paramount importance to ensure that the annotation data is up to date, otherwise
+you may observe invalid results.
+* Benjamini-Hochberg Procedure allows for us to conveniently bypass problems with false positives that we have to factor in as we increase the number of hypothesis' we analyze. 
 ===Outlook===
 
-* Point 1
+* On to Assignment 3, and probably should look into significance of dispersion, as it is a concept I am not entirely comfortable with.
 
 '''This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
