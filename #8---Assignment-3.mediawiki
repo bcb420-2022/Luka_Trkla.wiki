@@ -13,11 +13,16 @@ Here is a link to [[R Notebook | https://github.com/bcb420-2022/Luka_Trkla/blob/
 
 ===Progress===
 ::Worked through the steps outlined in the assignment 3 to produce an initial GSEA result on the ranked list made in assignment 2.
-:::Note: something of interest, I struggled immensely with loading in the ranked data from assignment 2, to no avail. I found that the problem was really simple (and embarrassing). I would load in the ranked data, to which GSEA would say no errors were produced. However, it would not let me submit the list for consideration when actually trying to run GSEA. I found the solution  [https://tau.cmmt.ubc.ca/eVITTA/documentation/index2.html here,], which simply required that I change the file extension from .txt to .rnk. I leave this here with the hopes that someone who might not be familiar with GSEA (as I was) can take advantage of that mistake I made
-
+:::Note: something of interest, I struggled immensely with loading in the ranked data from assignment 2, to no avail. I found that the problem was really simple (and embarrassing). I would load in the ranked data, to which GSEA would say no errors were produced. However, it would not let me submit the list for consideration when actually trying to run GSEA. I found the solution  [https://tau.cmmt.ubc.ca/eVITTA/documentation/index2.html here], which simply required that I change the file extension from .txt to .rnk. I leave this here with the hopes that someone who might not be familiar with GSEA (as I was) can take advantage of that mistake I made.
+::Produced a network using the GSEA data using [https://cytoscape.org/ Cytoscape].
+:::An additional piece of information is that I spent some time exploring the apps on the cytoscape page, which I highly recommend anyone do prior to investing time into cytoscape. I found myself desiring more information on wiki paths, which we briefly encountered in class. If anyone else is looking for information on wikipaths, I found an up to date tutorial [https://cytoscape.org/cytoscape-tutorials/protocols/wikipathways-app/#/title here].
+::Drew conclusions from networks made from the GSEA data in my assignment submission.
+:::To add, I spent a lot of time trying to learn more about the relationship between various cell processes, particularly apoptosis and phagocytosis. As all of my samples did not afford me much information on how these 2 processes are related in normal cells, I found that reading [https://www.nature.com/articles/ni.3253 this article] explains how apoptotic cells signal to phagocytes that they are to be destroyed. This is just extra information though.
 ===Conclusions===
 
-* Network
+* GSEA offers us another approach to analyze our ranked list genes, instead of just using the previous method of thresholding, we can now use GSEA for non-thresholded analysis.
+* Non-thresholded methods allow for many signals to 'pass through' where they might've not had, had many of their genes not been differentially expressed.
+* The networks made from this data allow for us to abstract significantly, to gleam insights into how differential expression, gene relations and conditions might offer us therapeutic targets, or at least more insight into 'what is going on'. I found that I learned a lot about how cells regulate apoptosis, via actin cells, etc, that I go into in the assignment submission, that the research article really only alludes to. This can be used for future inquires and potentially finding even more efficient therapeutic targets.
 
 ===Outlook===
 
