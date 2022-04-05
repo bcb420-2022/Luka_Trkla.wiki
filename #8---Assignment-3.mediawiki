@@ -3,20 +3,22 @@ __TOC__
 {| class="wikitable"
 | Start Date || End Date || Time Estimate || Time Taken
 |-
-| 2022 Apr 4 || ?? || 6 Hours || ??
+| 2022 Apr 4 || 2022 Apr 5 || 6 Hours || 8 Hours
 |}
 
+Here is a link to [[R Notebook | https://github.com/bcb420-2022/Luka_Trkla/blob/main/A3_luka_trkla.Rmd]] that accompanies this journal entry.
+
 ===Objective===
-:; In 1 sentence
+:; To perform a non-thresholded gene set analysis, to observe the results in a network, and to make conclusions based on our initial sample hypothesis.
 
 ===Progress===
-:;Major Point
-::Minor Point
+::Worked through the steps outlined in the assignment 3 to produce an initial GSEA result on the ranked list made in assignment 2.
+:::Note: something of interest, I struggled immensely with loading in the ranked data from assignment 2, to no avail. I found that the problem was really simple (and embarrassing). I would load in the ranked data, to which GSEA would say no errors were produced. However, it would not let me submit the list for consideration when actually trying to run GSEA. I found the solution  [https://tau.cmmt.ubc.ca/eVITTA/documentation/index2.html here,], which simply required that I change the file extension from .txt to .rnk. I leave this here with the hopes that someone who might not be familiar with GSEA (as I was) can take advantage of that mistake I made
 
 ===Conclusions===
 
-* Point 1
+* Network
 
 ===Outlook===
 
-* Point 1
+* Finalize the journal for the end of the course.
