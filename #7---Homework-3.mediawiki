@@ -3,22 +3,23 @@ __TOC__
 {| class="wikitable"
 | Start Date || End Date || Time Estimate || Time Taken
 |-
-| 2022 Feb || 22 || 33 || 44
+| 2022 Apr 8 || 2022 Apr 8 || 20 Min || 10 Min.
 |}
 
 ===Objective===
-:; In 1 sentence
+:; To familiarize oneself with GSEA, a different approach to gene set analysis than investigated prior in the course.
 
 ===Progress===
-:;Major Point
-::Minor Point
+:: Worked through the instructions provided in the course page for this home work:
 
 ===Conclusions===
 
-* Point 1
+* Explain the reasons for using each of the above parameters.
+** This analysis is sensitive to outliers, therefore by constraining the smaller sets that would be poorly annotated, and excluding redundant larger sets that would not offer any unique insight into this pathway analysis, we can find more targeted solutions pertaining to our mesenchymal vs. immunoreactive query. The number of permutations simply increases the candidate pool for the number of possible 
 
+* For the last question, I don't know how to obtain these data points directly from GSEA, were we meant to go further into cytoscape to get leading edge data?
 ===Outlook===
 
-* Point 1
+* I'll circle back and review if this information can be obtained directly from GSEA or if we have to use cytoscape to find the details, as it is not available on the overview page provided by GSEA after analysis. 
 
 '''This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
